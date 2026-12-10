@@ -1,0 +1,11 @@
+{
+  "name": "shopify-expiring-token-reference",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Reference implementation for Shopify expiring offline access tokens: Postgres/Redis per-shop refresh lock, 30d recovery journal, and staged dry-run backfill.",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
