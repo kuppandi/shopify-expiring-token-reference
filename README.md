@@ -1,6 +1,6 @@
 # Shopify expiring offline tokens: reference migration
 
-Reference architecture and verified test harness for migrating Shopify apps from non-expiring offline tokens (`Jan 1, 2027` App Store delist · `Jan 15` merchant admin warnings · `Apr 1` HTTP `403` on Admin API; new custom apps after `Dec 1, 2026` require expiring tokens).
+Reference architecture and offline test harness for migrating Shopify apps from non-expiring offline tokens (`Jan 1, 2027` App Store delist · `Jan 15` merchant admin warnings · `Apr 1` HTTP `403` on Admin API; new custom apps after `Dec 1, 2026` require expiring tokens).
 
 ## Concurrency & Recovery Architecture
 
